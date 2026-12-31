@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+*.local.*
+*.env
+.env*
+# Never commit personal screenshots or ID photos
+*id_card*
+*id_front*
+*id_back*
+*address_proof*
+*jd_order*
+*taobao_order*
